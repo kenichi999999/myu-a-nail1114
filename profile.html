@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サロンについて | Myu-a Nail（ミューアネイル）名古屋市中川区高畑</title>
+  <meta name="description" content="Myu-a Nail（ミューアネイル）のサロンコンセプト・オーナー紹介。名古屋市中川区高畑のプライベートネイルサロン。子連れOK・完全予約制で、大人の女性がほっとできる空間づくりを大切にしています。">
+  <link rel="canonical" href="https://myu-a-nail.com/profile.html">
+  <meta property="og:title" content="サロンについて | Myu-a Nail（ミューアネイル）">
+  <meta property="og:description" content="名古屋市中川区高畑のプライベートネイルサロン。子連れOK・完全予約制。大人の女性がほっとできる空間です。">
+  <meta property="og:url" content="https://myu-a-nail.com/profile.html">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .concept-block {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .concept-body {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 2.4;
+      color: var(--c-text);
+    }
+    .concept-quote {
+      display: block;
+      font-family: var(--f-serif);
+      font-weight: 300;
+      font-size: 18px;
+      color: var(--c-accent);
+      margin: 40px 0;
+      line-height: 1.9;
+    }
+
+    .profile-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .profile-photo {
+      aspect-ratio: 3/4;
+      background: linear-gradient(160deg, #EDE4D8 0%, #C9A96E 100%);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .profile-photo-note {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 11px;
+      color: rgba(61,43,31,.4);
+      letter-spacing: 0.1em;
+    }
+    .profile-content {}
+    .profile-name {
+      font-family: var(--f-serif);
+      font-weight: 300;
+      font-size: 26px;
+      color: var(--c-text);
+      margin-bottom: 4px;
+    }
+    .profile-name-eng {
+      font-family: var(--f-eng);
+      font-style: italic;
+      font-weight: 300;
+      font-size: 14px;
+      color: var(--c-accent);
+      letter-spacing: 0.12em;
+      display: block;
+      margin-bottom: 28px;
+    }
+    .profile-text {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 2.3;
+      color: var(--c-text);
+      margin-bottom: 24px;
+    }
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+    .profile-tag {
+      padding: 5px 14px;
+      background: var(--c-main);
+      border: 1px solid rgba(201,169,110,.25);
+      border-radius: 14px;
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 12px;
+      color: var(--c-text-muted);
+    }
+
+    .commitment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .commitment-card {
+      padding: 36px 28px;
+      background: var(--c-bg);
+      border: 1px solid rgba(201,169,110,.15);
+      border-radius: 3px;
+      position: relative;
+    }
+    .commitment-num {
+      font-family: var(--f-eng);
+      font-style: italic;
+      font-weight: 300;
+      font-size: 48px;
+      color: rgba(201,169,110,.2);
+      line-height: 1;
+      position: absolute;
+      top: 16px;
+      right: 20px;
+    }
+    .commitment-title {
+      font-family: var(--f-serif);
+      font-weight: 300;
+      font-size: 17px;
+      color: var(--c-text);
+      margin-bottom: 14px;
+    }
+    .commitment-body {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 13px;
+      line-height: 2.1;
+      color: var(--c-text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .profile-layout { grid-template-columns: 1fr; }
+      .profile-photo { max-width: 200px; margin: 0 auto; aspect-ratio: 1/1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Myu-a Nail トップへ">
+        Myu-a Nail
+        <small>ミューアネイル</small>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="header-nav">
+          <li><a href="profile.html" aria-current="page">サロンについて</a></li>
+          <li><a href="menu.html">メニュー・料金</a></li>
+          <li><a href="gallery.html">ギャラリー</a></li>
+          <li><a href="access.html">アクセス</a></li>
+        </ul>
+      </nav>
+      <a href="https://line.me/R/ti/p/@099vipbu" class="header-cta" target="_blank" rel="noopener noreferrer" aria-label="LINEで予約">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+        LINE予約
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開閉" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション">
+      <a href="profile.html" onclick="closeNav()" aria-current="page">サロンについて</a>
+      <a href="menu.html"    onclick="closeNav()">メニュー・料金</a>
+      <a href="gallery.html" onclick="closeNav()">ギャラリー</a>
+      <a href="access.html"  onclick="closeNav()">アクセス</a>
+    </nav>
+  </header>
+
+  <div class="page-hero" role="img" aria-label="サロンについてページ">
+    <div class="page-hero-inner">
+      <span class="page-hero-eng">About Myu-a Nail</span>
+      <h1 class="page-hero-title">サロンについて</h1>
+      <p class="page-hero-sub">コンセプト・オーナー紹介・よくある質問</p>
+    </div>
+  </div>
+
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="index.html">トップ</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    <span aria-current="page">サロンについて</span>
+  </nav>
+
+  <main role="main">
+
+    <!-- Concept -->
+    <section class="section-bg-sub" aria-labelledby="concept-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— Concept —</span>
+        <h2 class="section-heading fade-up" id="concept-heading">ご褒美の時間を、あなたに</h2>
+        <div class="section-rule fade-up"></div>
+
+        <div class="concept-block">
+          <p class="concept-body fade-up">
+            忙しい毎日の中で、少しだけ自分を労わる時間。<br>
+            Myu-a Nail（ミューアネイル）は、名古屋市中川区高畑に佇む<br>
+            完全プライベートのネイルサロンです。<br><br>
+            子育て中のお母さん、仕事帰りのOL、週末のひとり時間——<br>
+            どんな立場の女性にも、ほっとできる場所でありたい。<br>
+            そんな想いで一からつくりあげたサロンです。
+          </p>
+
+          <em class="concept-quote fade-up">
+            "一人ひとりの指先に、丁寧な時間を"
+          </em>
+
+          <p class="concept-body fade-up">
+            お子様連れでも安心してお越しいただけるよう、<br>
+            ゆったりとしたスペースと時間を確保しています。<br><br>
+            持ち込みデザインやカラーのご相談など、<br>
+            何でもお気軽にLINEまたはInstagramでご連絡ください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Owner Profile -->
+    <section class="section-bg-bg" aria-labelledby="owner-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— Owner —</span>
+        <h2 class="section-heading fade-up" id="owner-heading">オーナー紹介</h2>
+        <div class="section-rule fade-up"></div>
+
+        <div class="profile-layout fade-up">
+          <div class="profile-photo" role="img" aria-label="オーナー写真">
+            <span style="font-size:40px;" aria-hidden="true">💅</span>
+            <p class="profile-photo-note">owner photo</p>
+          </div>
+
+          <div class="profile-content">
+            <h3 class="profile-name">ミューア</h3>
+            <span class="profile-name-eng">Myu-a / Owner &amp; Nail Artist</span>
+
+            <p class="profile-text">
+              はじめまして、Myu-a Nail オーナーのミューアです。
+            </p>
+            <p class="profile-text">
+              以前から「女性が自分らしく輝ける場所」を作りたいという夢を持っており、名古屋市中川区高畑でプライベートネイルサロンをオープンしました。
+            </p>
+            <p class="profile-text">
+              私自身も子育て中であり、「子連れでも気軽に行けるサロンがあれば」という経験から、<strong>子連れOK</strong>を当サロンの大切なポリシーとしています。お子様がそばにいても、施術に集中できる環境を整えています。
+            </p>
+            <p class="profile-text">
+              お客様の「こんなデザインにしたい」というご要望を大切にし、持ち込みデザイン・ご相談から丁寧に対応いたします。初めてのご来店でも緊張せずにお越しください。
+            </p>
+
+            <div class="profile-tags">
+              <span class="profile-tag">子連れOK</span>
+              <span class="profile-tag">持ち込みデザイン対応</span>
+              <span class="profile-tag">完全予約制</span>
+              <span class="profile-tag">プライベートサロン</span>
+              <span class="profile-tag">名古屋市中川区</span>
+              <span class="profile-tag">高畑・八田エリア</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commitments -->
+    <section class="section-bg-main" aria-labelledby="commitment-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— Our Promise —</span>
+        <h2 class="section-heading fade-up" id="commitment-heading">こだわり</h2>
+        <div class="section-rule fade-up"></div>
+
+        <div class="commitment-grid">
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">01</span>
+            <h3 class="commitment-title">プライベートな空間</h3>
+            <p class="commitment-body">他のお客様と顔を合わせることなく、ゆったりとした空間で施術を受けていただけます。周りを気にせず、リラックスしてお過ごしください。</p>
+          </div>
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">02</span>
+            <h3 class="commitment-title">子連れでも安心</h3>
+            <p class="commitment-body">お子様連れでも遠慮なくお越しください。施術中もそばで遊んでいただけるスペースをご用意。お子様のペースに合わせてスケジュールを組みます。</p>
+          </div>
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">03</span>
+            <h3 class="commitment-title">丁寧な施術・ケア</h3>
+            <p class="commitment-body">ネイルカラーだけでなく、甘皮ケアや爪の形整えも丁寧に行います。長持ちするジェルネイルを目指して、下処理から仕上げまで手を抜きません。</p>
+          </div>
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">04</span>
+            <h3 class="commitment-title">持ち込みデザイン対応</h3>
+            <p class="commitment-body">Instagram・Pinterestなどで見つけたお気に入りのデザイン画像をそのままお送りください。事前にデザインを確認し、丁寧に再現いたします。</p>
+          </div>
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">05</span>
+            <h3 class="commitment-title">完全予約制でお待たせしない</h3>
+            <p class="commitment-body">完全予約制のため、お待ちいただく時間がありません。予約通りの時間にご案内できるよう、スケジュール管理を徹底しています。</p>
+          </div>
+          <div class="commitment-card fade-up">
+            <span class="commitment-num">06</span>
+            <h3 class="commitment-title">明確な料金設定</h3>
+            <p class="commitment-body">料金表を明確に提示し、施術前にしっかりとご説明します。追加料金が発生する場合は事前にご連絡しますので、安心してご来店いただけます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section-bg-sub" aria-labelledby="features-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— For Your Visit —</span>
+        <h2 class="section-heading fade-up" id="features-heading">ご来店について</h2>
+        <div class="section-rule fade-up"></div>
+
+        <div class="features-grid">
+          <div class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">👶</div>
+            <h3 class="feature-name">子連れOK</h3>
+            <p class="feature-desc">ベビーカーでのご来店も可能です。施術中もお子様をそばに置いていただけます。</p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">📅</div>
+            <h3 class="feature-name">完全予約制</h3>
+            <p class="feature-desc">LINEまたはInstagram DMにてご予約。ご希望の日時・メニューをお伝えください。</p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3 class="feature-name">持ち込みデザインOK</h3>
+            <p class="feature-desc">参考画像をご予約時にお送りいただければ事前確認できます。</p>
+          </div>
+          <div class="feature-card fade-up">
+            <div class="feature-icon" aria-hidden="true">💳</div>
+            <h3 class="feature-name">お支払い</h3>
+            <p class="feature-desc">現金でのお支払いをお願いしています。詳細はLINEにてご確認ください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-bg-bg" aria-labelledby="faq-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— FAQ —</span>
+        <h2 class="section-heading fade-up" id="faq-heading">よくある質問</h2>
+        <div class="section-rule fade-up"></div>
+
+        <div class="faq-list fade-up" style="max-width: 720px; margin: 0 auto;">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">初めてでも予約できますか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">もちろんです。ネイル初心者の方もお気軽にご来店いただけます。カラーやデザインのご相談もLINEで事前に承りますのでお気軽にどうぞ。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">子連れで来てもいいですか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">大歓迎です！お子様がそばにいられるスペースをご用意しています。月齢・年齢を問わずお越しいただけます。ベビーカーでのご来店も可能ですので、ご予約時にお知らせください。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">当日キャンセルはできますか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">急なご事情の場合はできるだけお早めにLINEまたはInstagramにてご連絡ください。前日・当日のキャンセルはできる限りお控えいただくようお願いしています。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">持ち込みデザインはどうやって共有すればいいですか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">ご予約の際にLINEまたはInstagram DMで参考画像をお送りください。InstagramやPinterestのスクリーンショットでも問題ありません。複数枚お送りいただくとより理想に近いデザインをご提案できます。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">他店でしたネイルのオフもできますか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">他店オフも対応しております。¥2,750〜となります。ジェルの状態によって追加料金が発生する場合があります。ご予約時にご相談ください。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">駐車場はありますか？</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">専用駐車場はございませんが、近隣にコインパーキングがあります。詳細な場所はご予約後にLINEにてご案内いたします。</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span class="faq-q-text">支払い方法を教えてください。</span>
+              <span class="faq-q-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" role="region">現在、現金でのお支払いをお願いしております。その他のお支払い方法については、ご予約時にお問い合わせください。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation-section" aria-labelledby="res-heading">
+      <div class="section-wrap reservation-inner">
+        <span class="section-label fade-up">— Reservation —</span>
+        <h2 class="section-heading fade-up" id="res-heading">ご予約・お問い合わせ</h2>
+        <div class="section-rule fade-up"></div>
+        <p class="reservation-note fade-up">
+          ご不明な点やご相談もお気軽に。<br>
+          LINEまたはInstagram DMにてお待ちしております。<br>
+          初めての方・子連れの方も大歓迎です。
+        </p>
+        <div class="reservation-cta-row fade-up">
+          <a href="https://line.me/R/ti/p/@099vipbu" class="btn btn--line btn--lg" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+            LINEで予約・相談
+          </a>
+          <a href="https://www.instagram.com/myu_a_nail1114/" class="btn btn--insta btn--lg" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram DM
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-logo-wrap">
+          <p class="footer-logo">Myu-a Nail</p>
+          <small>ミューアネイル</small>
+        </div>
+        <address class="footer-info">
+          <strong>〒454-0803　愛知県名古屋市中川区高畑4-58 1D</strong>
+          地下鉄東山線「高畑」駅 徒歩約5分 ／ 「八田」駅 徒歩約8分<br>
+          完全予約制 ／ 子連れOK ／ プライベートネイルサロン
+        </address>
+        <nav class="footer-nav" aria-label="フッターリンク">
+          <a href="index.html">トップ</a>
+          <a href="profile.html">サロンについて</a>
+          <a href="menu.html">メニュー・料金</a>
+          <a href="gallery.html">ギャラリー</a>
+          <a href="access.html">アクセス</a>
+          <a href="https://www.instagram.com/myu_a_nail1114/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+      <p class="footer-bottom"><small>© 2024 Myu-a Nail（ミューアネイル）All Rights Reserved.</small></p>
+    </div>
+  </footer>
+
+  <a href="https://line.me/R/ti/p/@099vipbu" class="line-fixed" target="_blank" rel="noopener noreferrer" aria-label="LINEで予約する">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+    LINE予約
+  </a>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+    });
+    function closeNav() { mobileNav.classList.remove('open'); hamburger.setAttribute('aria-expanded','false'); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+      });
+    });
+
+    const fadeEls = document.querySelectorAll('.fade-up');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); } });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      fadeEls.forEach(el => io.observe(el));
+    } else { fadeEls.forEach(el => el.classList.add('visible')); }
+  </script>
+</body>
+</html>

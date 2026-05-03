@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 画像・CSSは公開
+Allow: /css/
+Allow: /images/
+
+Sitemap: https://myu-a-nail.com/sitemap.xml

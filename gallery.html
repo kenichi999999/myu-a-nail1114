@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品ギャラリー | Myu-a Nail（ミューアネイル）名古屋市中川区高畑</title>
+  <meta name="description" content="Myu-a Nail（ミューアネイル）のネイル作品ギャラリー。ワンカラー・フレンチ・デザインネイルなど、名古屋市中川区高畑のプライベートネイルサロンの施術実績をご覧ください。">
+  <link rel="canonical" href="https://myu-a-nail.com/gallery.html">
+  <meta property="og:title" content="作品ギャラリー | Myu-a Nail（ミューアネイル）">
+  <meta property="og:description" content="ワンカラー・フレンチ・デザインネイルなど作品をご覧ください。名古屋市中川区高畑。">
+  <meta property="og:url" content="https://myu-a-nail.com/gallery.html">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ===== Gallery page specific ===== */
+    .gallery-full {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .gallery-full .gallery-item { aspect-ratio: 1/1; }
+    .gallery-full .gallery-item--wide { grid-column: span 2; aspect-ratio: 2/1; }
+    .gallery-full .gallery-item--tall { grid-row: span 2; aspect-ratio: 1/2; }
+
+    .gallery-filter {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border-radius: 20px;
+      border: 1px solid rgba(201,169,110,.35);
+      background: transparent;
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 13px;
+      color: var(--c-text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--c-accent);
+      border-color: var(--c-accent);
+      color: #fff;
+    }
+
+    .gallery-caption {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 11px;
+      color: rgba(61,43,31,.32);
+      letter-spacing: 0.08em;
+      text-align: center;
+    }
+
+    .insta-cta {
+      background: var(--c-sub);
+      border-radius: 3px;
+      padding: 48px 32px;
+      text-align: center;
+      margin-top: 64px;
+      border: 1px solid rgba(201,169,110,.2);
+    }
+    .insta-cta-label {
+      font-family: var(--f-eng);
+      font-style: italic;
+      font-weight: 300;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      color: var(--c-accent);
+      display: block;
+      margin-bottom: 12px;
+    }
+    .insta-cta-title {
+      font-family: var(--f-serif);
+      font-weight: 300;
+      font-size: 22px;
+      color: var(--c-text);
+      margin-bottom: 10px;
+    }
+    .insta-cta-desc {
+      font-family: var(--f-sans);
+      font-weight: 300;
+      font-size: 14px;
+      color: var(--c-text-muted);
+      line-height: 2;
+      margin-bottom: 28px;
+    }
+    .insta-handle {
+      display: inline-block;
+      font-family: var(--f-eng);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--c-accent);
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 768px) {
+      .gallery-full { grid-template-columns: repeat(2, 1fr); }
+      .gallery-full .gallery-item--wide { grid-column: 1/-1; aspect-ratio: 2/1; }
+      .gallery-full .gallery-item--tall { grid-row: span 1; aspect-ratio: 1/1; }
+    }
+    @media (max-width: 480px) {
+      .gallery-full { grid-template-columns: repeat(2, 1fr); gap: 5px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Myu-a Nail トップへ">
+        Myu-a Nail
+        <small>ミューアネイル</small>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="header-nav">
+          <li><a href="profile.html">サロンについて</a></li>
+          <li><a href="menu.html">メニュー・料金</a></li>
+          <li><a href="gallery.html" aria-current="page">ギャラリー</a></li>
+          <li><a href="access.html">アクセス</a></li>
+        </ul>
+      </nav>
+      <a href="https://line.me/R/ti/p/@099vipbu" class="header-cta" target="_blank" rel="noopener noreferrer" aria-label="LINEで予約">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+        LINE予約
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開閉" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション">
+      <a href="profile.html" onclick="closeNav()">サロンについて</a>
+      <a href="menu.html"    onclick="closeNav()">メニュー・料金</a>
+      <a href="gallery.html" onclick="closeNav()" aria-current="page">ギャラリー</a>
+      <a href="access.html"  onclick="closeNav()">アクセス</a>
+    </nav>
+  </header>
+
+  <div class="page-hero" role="img" aria-label="作品ギャラリーページ">
+    <div class="page-hero-inner">
+      <span class="page-hero-eng">Nail Gallery</span>
+      <h1 class="page-hero-title">作品ギャラリー</h1>
+      <p class="page-hero-sub">ワンカラー・フレンチ・デザインネイル</p>
+    </div>
+  </div>
+
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="index.html">トップ</a>
+    <span class="breadcrumb-sep" aria-hidden="true">›</span>
+    <span aria-current="page">作品ギャラリー</span>
+  </nav>
+
+  <main role="main">
+
+    <!-- ===== Gallery ===== -->
+    <section class="section-bg-main" aria-labelledby="gallery-heading">
+      <div class="section-wrap">
+        <span class="section-label fade-up">— Gallery —</span>
+        <h2 class="section-heading fade-up" id="gallery-heading">作品一覧</h2>
+        <div class="section-rule fade-up"></div>
+
+        <!-- Filter -->
+        <div class="gallery-filter fade-up" role="group" aria-label="ギャラリーフィルター">
+          <button class="filter-btn active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="hand">ハンドネイル</button>
+          <button class="filter-btn" data-filter="foot">フットネイル</button>
+          <button class="filter-btn" data-filter="design">デザイン</button>
+          <button class="filter-btn" data-filter="simple">シンプル</button>
+        </div>
+
+        <div class="gallery-full fade-up" role="list" aria-label="ネイル作品写真一覧">
+          <!-- Featured -->
+          <div class="gallery-item gallery-item--wide" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(145deg,#E8D5B0 0%,#C9A96E 55%,#B8935A 100%);"
+                 role="img" aria-label="ゴールドベージュ ワンカラー">
+              <div class="gallery-dots" aria-hidden="true">
+                <span class="gallery-dot" style="background:#C9A96E;"></span>
+                <span class="gallery-dot" style="background:#E8D5B0;"></span>
+                <span class="gallery-dot" style="background:#F5EFE6;"></span>
+              </div>
+              <p class="gallery-caption">ゴールドベージュ ワンカラー</p>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-item--tall" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(180deg,#F0E6D8 0%,#DDD0BE 100%);"
+                 role="img" aria-label="ミルクベージュ フレンチ">
+              <p class="gallery-caption">ミルクベージュ<br>フレンチ</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#EDE4D8 0%,#CFC0A8 100%);"
+                 role="img" aria-label="ライトブラウン シンプル">
+              <p class="gallery-caption">ライトブラウン</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#F5EFE6 0%,#D8C4A8 100%);"
+                 role="img" aria-label="ナチュラルホワイト">
+              <p class="gallery-caption">ナチュラルホワイト</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#DDD0BE 0%,#C9A96E 100%);"
+                 role="img" aria-label="テラコッタ">
+              <p class="gallery-caption">テラコッタ</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#F5EFE6 0%,#E8D5B0 100%);"
+                 role="img" aria-label="クリームベージュ">
+              <p class="gallery-caption">クリームベージュ</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#E8D5B0 0%,#D4BC90 100%);"
+                 role="img" aria-label="グラデーション ベージュ">
+              <p class="gallery-caption">グラデーション</p>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-item--wide" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(90deg,#F0E6D8 0%,#C8B49A 50%,#DDD0BE 100%);"
+                 role="img" aria-label="フットネイル ベージュ系">
+              <p class="gallery-caption">フットネイル ベージュ系</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#F5EFE6 0%,#C9A96E 100%);"
+                 role="img" aria-label="持ち込みデザイン">
+              <p class="gallery-caption">持ち込みデザイン</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#EDE4D8 0%,#B8935A 100%);"
+                 role="img" aria-label="秋カラー">
+              <p class="gallery-caption">秋カラー</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#F0E6D8 0%,#E8D5B0 50%,#C9A96E 100%);"
+                 role="img" aria-label="サンセットグラデーション">
+              <p class="gallery-caption">サンセット<br>グラデ</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="listitem">
+            <div class="gallery-item-inner"
+                 style="background:linear-gradient(135deg,#FDFCFA 0%,#EDE4D8 100%);"
+                 role="img" aria-label="クリアホワイト フレンチ">
+              <p class="gallery-caption">クリア<br>フレンチ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instagram CTA -->
+        <div class="insta-cta fade-up">
+          <span class="insta-cta-label">— Follow Us —</span>
+          <h3 class="insta-cta-title">最新の作品はInstagramで</h3>
+          <p class="insta-cta-desc">
+            新しい作品は随時Instagramに投稿しています。<br>
+            ご予約・デザインのご相談はInstagram DMでも承ります。
+          </p>
+          <a class="insta-handle" href="https://www.instagram.com/myu_a_nail1114/" target="_blank" rel="noopener noreferrer">
+            @myu_a_nail1114
+          </a>
+          <br>
+          <a href="https://www.instagram.com/myu_a_nail1114/"
+             class="btn btn--insta btn--lg"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Instagramでもっと作品を見る（外部リンク）">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagramを見る
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation-section" aria-labelledby="res-heading">
+      <div class="section-wrap reservation-inner">
+        <span class="section-label fade-up">— Reservation —</span>
+        <h2 class="section-heading fade-up" id="res-heading">ご予約</h2>
+        <div class="section-rule fade-up"></div>
+        <p class="reservation-note fade-up">
+          気になるデザインが見つかったら、お気軽にご連絡ください。<br>
+          Instagram・LINEでデザイン画像をお送りいただければ<br>
+          持ち込みデザインにも対応いたします。
+        </p>
+        <div class="reservation-cta-row fade-up">
+          <a href="https://line.me/R/ti/p/@099vipbu" class="btn btn--line btn--lg" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+            LINEで予約
+          </a>
+          <a href="https://www.instagram.com/myu_a_nail1114/" class="btn btn--insta btn--lg" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram DM
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-logo-wrap">
+          <p class="footer-logo">Myu-a Nail</p>
+          <small>ミューアネイル</small>
+        </div>
+        <address class="footer-info">
+          <strong>〒454-0803　愛知県名古屋市中川区高畑4-58 1D</strong>
+          地下鉄東山線「高畑」駅 徒歩約5分 ／ 「八田」駅 徒歩約8分<br>
+          完全予約制 ／ 子連れOK ／ プライベートネイルサロン
+        </address>
+        <nav class="footer-nav" aria-label="フッターリンク">
+          <a href="index.html">トップ</a>
+          <a href="profile.html">サロンについて</a>
+          <a href="menu.html">メニュー・料金</a>
+          <a href="gallery.html">ギャラリー</a>
+          <a href="access.html">アクセス</a>
+          <a href="https://www.instagram.com/myu_a_nail1114/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+      <p class="footer-bottom"><small>© 2024 Myu-a Nail（ミューアネイル）All Rights Reserved.</small></p>
+    </div>
+  </footer>
+
+  <a href="https://line.me/R/ti/p/@099vipbu" class="line-fixed" target="_blank" rel="noopener noreferrer" aria-label="LINEで予約する">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.816 4.269 8.845 10.036 9.608.391.084.922.259 1.057.595.121.305.079.779.038 1.088l-.171 1.028c-.053.305-.242 1.192 1.044.65 1.287-.542 6.921-4.07 9.442-6.971C23.301 14.57 24 12.538 24 10.304z"/></svg>
+    LINE予約
+  </a>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+    });
+    function closeNav() { mobileNav.classList.remove('open'); hamburger.setAttribute('aria-expanded','false'); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+
+    // Filter buttons (UI only — toggle active state)
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    const fadeEls = document.querySelectorAll('.fade-up');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); } });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      fadeEls.forEach(el => io.observe(el));
+    } else { fadeEls.forEach(el => el.classList.add('visible')); }
+  </script>
+</body>
+</html>
